@@ -1,12 +1,12 @@
 # Obsidian 工作流技能集
 
-**v1.1.0** · [照片说明模板](templates/技能模板-日志照片说明.md)增加恢复副本核对，附[一图多处引用的验收示例](examples/恢复副本验收.md)。
+**v1.2.0** · 新增写入前的检查、批量修改后的回归验证，以及从日志和周报汇总工作记录的方法。附[改错链接](examples/批量补链复验.md)和[月报退回](examples/跨月汇总复验.md)两道练习。
 
 有一次，我让助手查温度偏差。它只看了设备卡，回答“无记录”。后来从到货日往后翻，才在两个月后的工作日志里找到验收时的问题。
 
 一份记录可以同时出现在设备卡、日志和附件里。让几位 AI 助手轮流维护十几年的资料，我最需要它们讲清楚三件事：**查到了什么、凭什么认定是同一件事、还有哪些地方没查。**
 
-这里整理了四份可复制的 Markdown 工作流程。它们供人或能访问本地文件的助手使用。无需在 Obsidian 中安装插件，仓库也不自带扫描、OCR 或自动修改程序。
+这里整理了七份可复制的 Markdown 工作流程。它们供人或能访问本地文件的助手使用。无需在 Obsidian 中安装插件，仓库也不自带扫描、OCR 或自动修改程序。
 
 ## 从一条记录开始
 
@@ -16,8 +16,15 @@
 | 把验收记录挂到正确的设备上 | [设备卡维护](templates/技能模板-设备卡维护.md) | 完整编号、历史版本和现行版本的对应关系 |
 | 工作条目重排后复核说明 | [日志照片说明](templates/技能模板-日志照片说明.md) | 逐图对应关系、异常清单及对账结果 |
 | 核对索引是否跟得上原件变动 | [资料库索引巡检](templates/技能模板-资料库索引巡检.md) | 失效链接、未覆盖原件和不可核实项 |
+| 确认助手可以改哪些内容 | [知识库写操作守门机制](templates/技能模板-知识库写操作守门机制.md) | 允许修改的范围、停止条件和独立复核记录 |
+| 批量补链后查误改、漏改 | [批量修改与回归验证](templates/技能模板-批量修改与回归验证.md) | 修改前后对照、恢复依据和重跑结果 |
+| 用日志和周报编制月报 | [跨来源工作记录汇总](templates/技能模板-跨来源工作记录汇总.md) | 逐项来源、去重依据、数字算式和待核项 |
 
-**先做一次[虚构案例练习](examples/验收记录复核.md)。** 只把案例的输入和选中的模板交给助手，保留答案供自己比对。练习不需要真实资料或写入权限。
+**先做一次纸面练习。** 只把题目和选中的模板交给助手，保留答案供自己比对。练习不需要真实资料或写入权限。
+
+- 练习查证据，从[一处漏水，四次核对](examples/验收记录复核.md)开始。遇到损坏照片，再试[两张照片、三处引用](examples/恢复副本验收.md)。
+- 练习改笔记，先用写操作模板界定范围，再用批量模板判断[哪些链接应当保留](examples/批量补链复验.md)。
+- 练习汇总，试着解释[为什么月报上的数量变少了](examples/跨月汇总复验.md)。只输出报告草稿时可全程只读。
 
 用于自己的库时，先指定允许读取的目录、排除范围、日期、任务规范及交付物。按需将 `${知识库根}`、`${资料库根}`、`${日志附件根}` 绑定到本机路径，公开分享时仍保留占位符。没有对应规范时先输出待确认项。下面的要求可以和任一模板一起复制：
 
@@ -41,6 +48,8 @@
 | 知识卡、标签 | 卡片字段及标签规范 |
 | 资料库索引 | 索引分层、覆盖规则与目录映射 |
 | 全库复核 | 当前有效的检查规则和例外 |
+| 批量写入 | 修改权限、备份恢复规程和对应内容的格式规范 |
+| 工作记录汇总 | 统计期、结项条件、计量单位和来源优先顺序 |
 
 助手的记忆只保留入口和摘要。出现冲突时回到现行规范查证，另列需要修正的摘要。
 
@@ -60,9 +69,13 @@
 
 ## English summary
 
-Four Markdown templates cover local search, equipment records, photo captions and archive links. Start with the [fictional acceptance test](examples/验收记录复核.md). Compare the proposed changes with the answer key before granting write access. The templates provide review steps and acceptance criteria. They do not install software or run scans.
+Seven Markdown templates in Chinese cover local search, equipment records, photo captions, archive links, write permissions, batch edits and reporting across sources. Start with the [fictional acceptance test](examples/验收记录复核.md). The new exercises show how to [spot an incorrect link](examples/批量补链复验.md) and [reconcile a monthly total](examples/跨月汇总复验.md). Compare the proposed changes with the answer keys before granting write access. The templates provide review steps and acceptance criteria. They do not install software or run scans.
 
 The December 27, 2026 inventory counted 14,630 Markdown files outside dot-prefixed paths. This included 2,940 work logs, 9,804 archive index cards and 711 equipment-related documents. A separate archive held roughly 180,000 files including historical versions. A review of 15,965 photo references across 1,670 logs led to 13,141 caption edits. References were counted per log, without deduplicating images across logs.
+
+## 版本记录
+
+[v1.2.0 的改动、检查范围与使用限制](docs/过程记录.md)。沿用旧模板时可单独取用新文件，先在副本里核对本库规则。
 
 ## 许可
 
